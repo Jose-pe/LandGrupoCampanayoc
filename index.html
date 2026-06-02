@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grupo Campanayoc</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="/css/main.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+ 
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbarra navbar-expand-lg navbar-dark fixed-top">
+ <div class="container-fluid">
+  <div class="row align-items-center">
+    <div class="col-3 text-start">
+     <i class="fa-solid fa-bars fa-2xl p-2" id="menu-button" style="color: rgb(255, 255, 255);" onclick="toggleMenu()"></i>
+         <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+<div class="sidebar" id="sidebar">
+  <span  onclick="toggleMenu()" class=" text-end"><i class="fa-solid fa-xmark fa-2xl fa-x" style="color: rgb(255, 255, 255);"></i></span>
+  <a href="#hero">INICIO</a>
+  <a href="#">IL OLIVO</a>
+  <a href="#">CATEDRAL</a>
+  <a href="#">ORIGEN</a>
+  <a href="#footer">CONTACTO</a>
+</div>
+    </div>
+   
+    <div class="col-6 text-center">
+       <a class="navbar-brand fw-bold text-center" href="#"><img src="/img-land/log-main.png" alt=""></a>
+    </div>
+    <div class="col-3 text-end">
+     <div class="dropdown p-2">
+  <a class="btn btn-outline-light dropdown-toggle btn-sm" type="button" id="dropdownMenu2" data-bs-toggle="dropdown" aria-expanded="false">
+    ES
+  </a>
+  <ul class="dropdown-menu" aria-labelledby="dropdownMenu2">
+    <li><a class="dropdown-item" type="button">EN</a></li>
+    
+  </ul>
+</div>
+          
+          
+        
+          
+    </div>
+  </div>
+ </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero d-flex align-items-center text-center" id="hero">
+    <video autoplay loop muted playsinline class="back-video">
+        <source src="/video/herovideo.mp4" type="video/mp4">
+    </video>
+  <div class="container hero-content">
+    <h1 class="display-3">Experiencias Gastronómicas</h1>
+    <h3 class="lead">Cusco - Perú </h3>
+  </div>
+</section>
+
+<!-- NOSOTROS -->
+<section id="nosotros" class="section text-center">
+  <div class="container">
+    <h2 class="mb-4 mt-3">Nosotros</h2>
+    <p class="mx-auto" style="max-width:700px;">
+      Somos un grupo gastronómico enfocado en brindar experiencias únicas,
+      combinando tradición peruana con innovación culinaria.
+    </p>
+  </div>
+</section>
+
+<!-- RESTAURANTES -->
+<section id="restaurantes" class="section bg-white">
+  <div class="container">
+   
+
+    <div class="row g-4">
+      <div class="col-md-4">
+    <a href="">
+        <div class="hover-container rounded shadow">
+    
+    <!-- Imagen de fondo -->
+    <img src="/img-land/land-catedral.png" 
+         class="img-fluid w-100 d-block bg-img" alt="Fondo">
+
+    <!-- Logo superpuesto -->
+    <div class="position-absolute top-50 start-50 translate-middle" style="z-index: 2;">
+      <img src="/img-land/logo-catedral.png" 
+           class="img-fluid logo-shadow"  alt="Logo">
+    </div>
+    
+  </div></a>
+      </div>
+
+      <div class="col-md-4">
+        <a href="">
+        <div class="hover-container rounded shadow">
+    
+    <!-- Imagen de fondo -->
+    <img src="/img-land/land-olivo.png" 
+         class="img-fluid w-100 d-block bg-img" alt="Fondo">
+
+    <!-- Logo superpuesto -->
+    <div class="position-absolute top-50 start-50 translate-middle" style="z-index: 2;">
+      <img src="/img-land/logo-olivo.png" 
+           class="img-fluid w-100 logo-shadow" alt="Logo">
+    </div>
+    
+  </div></a>
+      </div>
+
+      <div class="col-md-4">
+        <a href="">
+        <div class="hover-container rounded shadow">
+    
+    <!-- Imagen de fondo -->
+    <img src="/img-land/land-origen.png" 
+         class="img-fluid w-100 d-block bg-img" alt="Fondo">
+
+    <!-- Logo superpuesto -->
+    <div class="position-absolute top-50 start-50 translate-middle" style="z-index: 2;">
+      <img src="/img-land/logo-origen.png" 
+           class="logo-shadow logo-origen"  alt="Logo">
+    </div>
+    
+  </div></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA 
+<section id="galeria" class="section">
+  <div class="container">
+    <h2 class="text-center mb-5">Galería</h2>
+    <div class="row g-3 gallery">
+      <div class="col-md-4"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836"></div>
+      <div class="col-md-4"><img src="https://images.unsplash.com/photo-1499028344343-cd173ffc68a9"></div>
+      <div class="col-md-4"><img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327"></div>
+    </div>
+  </div>
+</section>-->
+
+<!-- CONTACTO -->
+ 
+
+<hr>
+
+<!-- FOOTER -->
+
+<footer class="container pt-3 footer-main" id="footer">
+  <div class="row gy-4">
+
+    <!-- COLUMNA IZQUIERDA -->
+    <div class="col-12 col-md-6 text-center text-md-start">
+      <h5 class="fw-bold mb-2">Grupo Campanayoc 2026 ©</h5>
+      <p class="mb-3 text-muted">Contáctanos</p>
+
+      <button class="btn btn-dark mb-4">
+        Reserva con nosotros
+      </button>
+    
+      <!-- Redes -->
+      <div class="d-flex flex-column gap-2 align-items-center align-items-md-start">
+        
+        <a class="links d-flex align-items-center text-decoration-none text-dark" target="_blank" href="https://www.instagram.com/ilolivoristorante/">
+          <i class="fa-brands fa-instagram fa-lg me-2"></i>
+          <span>@ilolivoristorante</span>
+        </a>
+
+        <a class="links d-flex align-items-center text-decoration-none text-dark" target="_blank" href="https://www.instagram.com/origen.cusco/">
+          <i class="fa-brands fa-instagram fa-lg me-2"></i>
+          <span>@origen.cusco</span>
+        </a>
+
+        <a class="links d-flex align-items-center text-decoration-none text-dark" target="_blank" href="https://www.instagram.com/catedral.restaurant">
+          <i class="fa-brands fa-instagram fa-lg me-2"></i>
+          <span>@catedral.restaurant</span>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- COLUMNA DERECHA -->
+     <div class="col-12 col-md-6 d-flex flex-column align-items-center align-self-md-center align-items-md-end">
+      <ul class="list-unstyled mb-0">
+        <li class="pb-3">
+          <i class="fa-solid fa-plus me-2"></i>
+          Trabaja con nosotros
+        </li>
+        <li>
+          <i class="fa-solid fa-plus me-2"></i>
+          Libro de Reclamaciones
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Línea inferior -->
+  <div class="text-center mt-4 pt-3 border-top">
+    <small class="text-muted">© 2026 Grupo Campanayoc. Todos los derechos reservados.</small>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  // Navbar cambia al hacer scroll
+  window.addEventListener("scroll", function() {
+    document.querySelector(".navbarra").classList.toggle("scrolled", window.scrollY > 50);
+  });
+
+   function toggleMenu() {
+    document.getElementById("sidebar").classList.toggle("active");
+    document.getElementById("overlay").classList.toggle("active");
+  }
+</script>
+
+</body>
+</html>
